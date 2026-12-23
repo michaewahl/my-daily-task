@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "date": "2026-12-24",
+  "revision": 1,
+  "status": "approved",
+  "context": "2h open · leave at 11:00",
+  "priorities": [
+    {"title": "Outline the neighborhood workshop", "firstStep": "List three things to cover", "category": "Workshop"},
+    {"title": "Return the library books", "firstStep": "Put the books in the tote", "category": "Errands"},
+    {"title": "Pick a trail for Saturday", "firstStep": "Open the park map", "category": "Weekend"}
+  ],
+  "backlog": [
+    {"category": "Workshop", "tasks": ["Count the spare markers", "Set aside name tags"]},
+    {"category": "Home", "tasks": ["Refill the bird feeder", "Put winter gloves by the door"]}
+  ]
+}
